@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1638822671 source:c:\users\admin\desktop\21-22\asd\projet asd\prijet0\asd i\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<string.h>
+
